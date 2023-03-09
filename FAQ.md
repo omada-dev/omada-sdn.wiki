@@ -16,7 +16,7 @@
   - *[Comexe](https://www.comexe.cn/)*
   - *Custom* 
     - [Namecheap](#parameters---namecheap-ddns) (*Guides/FAQs: [Official Namecheap DDNS Knowledgebase](https://www.namecheap.com/support/knowledgebase/subcategory/11/dynamic-dns/)*)
-    - [Afraid DNS](https://freedns.afraid.org/)
+    - [FreeDNS](https://freedns.afraid.org/)
     - ...
 - **Status**: Click the checkbox to enable the Dynamic DNS entry.
 - **Interface**: Select the WAN port which the Dynamic DNS entry applies to.
