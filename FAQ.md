@@ -15,8 +15,8 @@
   - *[Peanuthull](http://www.oray.cn/)*
   - *[Comexe](https://www.comexe.cn/)*
   - *Custom* 
-    - [Namecheap](#parameters---namecheap-ddns) (*Guides/FAQs: [Official Namecheap DDNS Knowledgebase](https://www.namecheap.com/support/knowledgebase/subcategory/11/dynamic-dns/)*)
-    - [FreeDNS](https://freedns.afraid.org/)
+    - [Namecheap](FAQ---Omada-Dynamic-DNS---Namecheap-Example.md#parameters---namecheap-ddns) (*Guides/FAQs: [Official Namecheap DDNS Knowledgebase](https://www.namecheap.com/support/knowledgebase/subcategory/11/dynamic-dns/)*)
+    - [FreeDNS](FAQ---Omada-Dynamic-DNS---FreeDNS-Example.md#omada-ddns-service-parameters---freedns)
     - ...
 - **Status**: Click the checkbox to enable the Dynamic DNS entry.
 - **Interface**: Select the WAN port which the Dynamic DNS entry applies to.
