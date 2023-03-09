@@ -43,7 +43,7 @@
 - Following service provider are *integrated in Omada*:
 
   Service Provider | Homepage
-  -:|:-|:-:|:-:|:-
+  -:|:-
   *[DynDNS](https://account.dyn.com/)* | https://account.dyn.com/
   *[No-IP](https://www.noip.com/)* | https://www.noip.com/
   *[Peanuthull](http://www.oray.cn/)* | http://www.oray.cn/
