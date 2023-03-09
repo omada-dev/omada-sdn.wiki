@@ -26,7 +26,7 @@
 
 1. **click "Create New Dynamic DNS Entry"** button and create *Custom* service provider:
    
-   ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry.jpg](../../assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry.jpg "Create New Dynamic DNS Entry")
+   ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry.jpg](assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry.jpg "Create New Dynamic DNS Entry")
 
 2. **Enter your parameters for ddns service with namecheap**
 
@@ -36,7 +36,7 @@
      
      Example: *yoursubdomain.yourdomain.ltd*:
 
-     ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Namecheap_Subdomain.jpg](../../assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Namecheap_Subdomain.jpg "Create New Dynamic DNS Entry Example - Namecheap with Subdomain")
+     ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Namecheap_Subdomain.jpg](assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Namecheap_Subdomain.jpg "Create New Dynamic DNS Entry Example - Namecheap with Subdomain")
   
    #### Namecheap DDNS - Update Domain
    
@@ -44,8 +44,8 @@
      
      Example: *yourdomain.ltd*:
 
-     ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Namecheap_domain.jpg](../../assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Namecheap_domain.jpg "Create New Dynamic DNS Entry Example - Namecheap domain")
+     ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Namecheap_domain.jpg](assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Namecheap_domain.jpg "Create New Dynamic DNS Entry Example - Namecheap domain")
 
 3. **Click "Create"**
    
-   ![Create_Cancel_dark.jpg](../../assets/buttons/Create_Cancel_dark.jpg "Click 'Create' or 'Cancel'")
+   ![Create_Cancel_dark.jpg](assets/buttons/Create_Cancel_dark.jpg "Click 'Create' or 'Cancel'")

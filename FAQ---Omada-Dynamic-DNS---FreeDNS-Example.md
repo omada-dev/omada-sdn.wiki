@@ -48,15 +48,15 @@ Randomized Update Token	| Default option, simple, secure, my personal favorite. 
 
 1. **click "Create New Dynamic DNS Entry"** button and create *Custom* service provider:
    
-   ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry.jpg](../../assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry.jpg "Create New Dynamic DNS Entry")
+   ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry.jpg](assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry.jpg "Create New Dynamic DNS Entry")
 
 2. **Enter your parameters for ddns service with FreeDNS**
 
    Following screenshot uses *Username and Password* style:
-   ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Password_Username.png](../../assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Password_Username.png "Create New Dynamic DNS Entry for FreeDNS domain")
+   ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Password_Username.png](assets/How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Password_Username.png "Create New Dynamic DNS Entry for FreeDNS domain")
 
    
 
 3. **Click "Create"**
    
-   ![Create_Cancel_dark.jpg](../../assets/buttons/Create_Cancel_dark.jpg "Click 'Create' or 'Cancel'")
+   ![Create_Cancel_dark.jpg](assets/buttons/Create_Cancel_dark.jpg "Click 'Create' or 'Cancel'")
