@@ -3,10 +3,10 @@
 <!-- TOC -->
 
 - [Omada Dynamic DNS description](#omada-dynamic-dns-description)
-  - [Omada DDNS parameter description](#omada-ddns-parameter-description)
+    - [Omada DDNS parameter description](#omada-ddns-parameter-description)
 - [DDNS Services integrated in Omada](#ddns-services-integrated-in-omada)
 - [Custom DDNS Services integrated in Omada](#custom-ddns-services-integrated-in-omada)
-  - [Create New Dynamic DNS Entry](#create-new-dynamic-dns-entry)
+    - [Create New Dynamic DNS Entry](#create-new-dynamic-dns-entry)
 
 <!-- /TOC -->
 
@@ -23,7 +23,7 @@
   - *[Comexe](https://www.comexe.cn/)*
   - *Custom* 
     - [Namecheap](#parameters---namecheap-ddns) (*Guides/FAQs: [Official Namecheap DDNS Knowledgebase](https://www.namecheap.com/support/knowledgebase/subcategory/11/dynamic-dns/)*)
-    - [Afraid DNS](https://freedns.afraid.org/)
+    - [FreeDNS](https://freedns.afraid.org/)
     - ...
 - **Status**: Click the checkbox to enable the Dynamic DNS entry.
 - **Interface**: Select the WAN port which the Dynamic DNS entry applies to.
