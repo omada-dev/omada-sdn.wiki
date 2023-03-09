@@ -67,7 +67,7 @@
 
 2. **Enter your parameters for ddns service with FreeDNS**
 
-   You can use *Username and Password, inline* or *Username and Password*. (*for more info, check [DDNS service Parameters - FreeDNS](#omada-ddns-parameter-description)*) 
+   You can use *Username and Password, inline* or *Username and Password*. (*for more info, check [Omada DDNS service Parameters](#omada-ddns-parameter-description)*) 
 
    ![DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Password_Username.png](assets//How_to_DDNS_custom/DDNS_-_Create_New_custom_Dynamic_DNS_Entry_-_Password_Username.png "Create New Dynamic DNS Entry for FreeDNS domain")
 
