@@ -34,7 +34,7 @@
 ## DDNS Services integrated in Omada
 
 - Following service provider are *integrated in Omada*:
-
+  
   Service Provider | Homepage
   -:|:-
   *[DynDNS](https://account.dyn.com/)* | https://account.dyn.com/
