@@ -74,8 +74,3 @@
 3. **Click "Create"**
    
    ![Create_Cancel_dark.jpg](assets//buttons/Create_Cancel_dark.jpg "Click 'Create' or 'Cancel'")
-
-### Omada Custom Dynamic DNS Examples with screenshots
-
-- [FreeDNS - Example using HTTP authentication](FAQ_Omada_Dynamic_DNS/FAQ_Omada_Dynamic_DNS_-_FreeDNS_Example.md#ddns-service-example---freedns):
-- [Namecheap - Example using HTTP authentication](FAQ_Omada_Dynamic_DNS/FAQ_Omada_Dynamic_DNS_-_Namecheap_Example.md#omada-ddns-service-example---namecheap)
