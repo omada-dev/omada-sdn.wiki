@@ -1,7 +1,21 @@
 **Omada help description version**: `5.9.9`
 
-
 # Frequently asked questions (FAQ)
+
+<!-- TOC -->
+
+- [Frequently asked questions (FAQ)](#frequently-asked-questions-faq)
+  - [Omada Dynamic DNS](#omada-dynamic-dns)
+    - [Omada DDNS parameter description](#omada-ddns-parameter-description)
+  - [DDNS Services integrated in Omada](#ddns-services-integrated-in-omada)
+  - [Custom DDNS Services integrated in Omada](#custom-ddns-services-integrated-in-omada)
+    - [Create New Dynamic DNS Entry](#create-new-dynamic-dns-entry)
+  - [How to get root password?](#how-to-get-root-password)
+      - [Reboot device with `reboot -f`](#reboot-device-with-reboot--f)
+    - [Why would I need root password?](#why-would-i-need-root-password)
+    - [Why is it a bad idea if router's is publicly reachable over ssh?](#why-is-it-a-bad-idea-if-routers-is-publicly-reachable-over-ssh)
+
+<!-- /TOC -->
 
 ## Omada Dynamic DNS
 
@@ -74,3 +88,101 @@
 3. **Click "Create"**
    
    ![Create_Cancel_dark.jpg](assets//buttons/Create_Cancel_dark.jpg "Click 'Create' or 'Cancel'")
+
+## How to get root password?
+
+You need mac address of your router, as example
+
+- device's MAC address: `AA:BB:CC:DD:EE:FF`
+- User: `admin`
+  - *If in standalone, use the user created on first boot, as example admin*
+  - *If adapted to omada, you can find username under "Site settings -> Site -> Device account"* 
+
+`[MAC ADDRESS][USER]` needs to be hashed with md5 and first 16 signs are root password. This would be example how one can get and print root password for ability to copy&paste it in one line:
+
+
+```bash
+echo -n "AA:BB:CC:DD:EE:FFadmin" | md5sum | cut -b 1-16
+b4020407a61e8b9a
+```
+
+This is how it looks like with er605v1 v1.3.0*:
+
+```bash
+root@rock8:~# ssh er605 -l root
+root@192.168.22.1's password: 
+
+
+BusyBox v1.22.1 (2023-04-23 16:38:59 CST) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+  _______                     ________        __
+ |       |.-----.-----.-----.|  |  |  |.----.|  |_
+ |   -   ||  _  |  -__|     ||  |  |  ||   _||   _|
+ |_______||   __|_____|__|__||________||__|  |____|
+          |__| W I R E L E S S   F R E E D O M
+ -----------------------------------------------------
+ BARRIER BREAKER (Barrier Breaker, unknown)
+ -----------------------------------------------------
+  * 1/2 oz Galliano         Pour all ingredients into
+  * 4 oz cold Coffee        an irish coffee mug filled
+  * 1 1/2 oz Dark Rum       with crushed ice. Stir.
+  * 2 tsp. Creme de Cacao
+ -----------------------------------------------------
+root@ER605:~#
+```
+
+er605v2 looks a little bit different:
+```bash
+$ ssh er605 -l root
+root@192.168.10.1's password: 
+
+>
+```
+
+Commands available on current er605v2:
+```bash
+Commands available:
+  help                                                 Show available commands
+  exit                                                 Exit from current mode
+  enable                                               Turn on privileged commands
+  disable                                              Turn off privileged commands
+```
+
+If you type and run: `enable`, then you can run configuration command to configure er605v2 over ssh:
+
+```bash
+Commands available:
+  help                                                 Show available commands
+  exit                                                 Exit from current mode
+  enable                                               Turn on privileged commands
+  disable                                              Turn off privileged commands
+  configure                                            Enter configuration mode
+```
+
+#### Reboot device with `reboot -f`
+
+To reboot device:
+
+1. connect over SSH to your router
+2. Run:
+   ```bash
+   reboot -f
+   ```
+
+
+### Why would I need root password?
+
+- Sometimes one wants to have root access
+  *as most commands in terminal can be only executed by root user, like as example `ping` or `iperf`.*
+- To reboot a device over ssh
+  *as there is no other possibility to reboot without reseting it to factory defaults. With last few versions of omada SDN and firmware for er605 v1, router gets often in disconnected state despite that it is connected and reachable over wan ports.*
+- If router is is adapted to omada and located far away
+  *then it is handy to run commands over ssh simply reboot router over SSH. Please take note that latest versions of er605v2 is different to er605v1.
+
+### Why is it a bad idea if router's is publicly reachable over ssh?
+
+Because tplink uses a process for root password which can be automated. It is somehow ok if only consumer routers would be affected by this security issue, but if you run omada controller with business (only in name) products, then it is somehow a "cold" shower for admins if they are aware that everybody can get easily "root access" if device is physically reachable and a mac address on the back side can be backed up.
+
+Knowing that some company officially states it uses tp-link hardware, then anybody can walk to the company and if any tp-link device is physically accessable, then one can easily access the router over wlan.
+
