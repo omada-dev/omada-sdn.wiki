@@ -11,9 +11,9 @@
   - [Custom DDNS Services integrated in Omada](#custom-ddns-services-integrated-in-omada)
     - [Create New Dynamic DNS Entry](#create-new-dynamic-dns-entry)
   - [How to get root password?](#how-to-get-root-password)
-      - [Reboot device with `reboot -f`](#reboot-device-with-reboot--f)
+    - [Reboot device with `reboot -f`](#reboot-device-with-reboot--f)
     - [Why would I need root password?](#why-would-i-need-root-password)
-    - [Why is it a bad idea if router's is publicly reachable over ssh?](#why-is-it-a-bad-idea-if-routers-is-publicly-reachable-over-ssh)
+    - [Why is it a bad idea if router is publicly reachable over ssh?](#why-is-it-a-bad-idea-if-router-is-publicly-reachable-over-ssh)
 
 <!-- /TOC -->
 
@@ -28,7 +28,7 @@
   - *[No-IP](https://www.noip.com/)*
   - *[Peanuthull](http://www.oray.cn/)*
   - *[Comexe](https://www.comexe.cn/)*
-  - *Custom* 
+  - *Custom*
     - [Namecheap](FAQ---Omada-Dynamic-DNS---Namecheap-Example#omada-ddns-service-example---namecheap) (*Guides/FAQs: [Official Namecheap DDNS Knowledgebase](https://www.namecheap.com/support/knowledgebase/subcategory/11/dynamic-dns/)*)
     - [FreeDNS](FAQ---Omada-Dynamic-DNS---FreeDNS-Example#ddns-service-example---freedns)
     - ...
@@ -43,6 +43,7 @@
   ```txt
   http://[USERNAME]:[PASSWORD]@api.cp.easydns.com/dyn/tomato.php?hostname=[DOMAIN]&myip=[IP]
   ```
+  
   The router will automatically update user information to the service provider.
 
 ## DDNS Services integrated in Omada
@@ -160,12 +161,13 @@ Commands available:
   configure                                            Enter configuration mode
 ```
 
-#### Reboot device with `reboot -f`
+### Reboot device with `reboot -f`
 
 To reboot device:
 
 1. connect over SSH to your router
 2. Run:
+
    ```bash
    reboot -f
    ```
@@ -180,9 +182,8 @@ To reboot device:
 - If router is is adapted to omada and located far away
   *then it is handy to run commands over ssh simply reboot router over SSH. Please take note that latest versions of er605v2 is different to er605v1.
 
-### Why is it a bad idea if router's is publicly reachable over ssh?
+### Why is it a bad idea if router is publicly reachable over ssh?
 
 Because tplink uses a process for root password which can be automated. It is somehow ok if only consumer routers would be affected by this security issue, but if you run omada controller with business (only in name) products, then it is somehow a "cold" shower for admins if they are aware that everybody can get easily "root access" if device is physically reachable and a mac address on the back side can be backed up.
 
-Knowing that some company officially states it uses tp-link hardware, then anybody can walk to the company and if any tp-link device is physically accessable, then one can easily access the router over wlan.
-
+Knowing that some company officially states it uses tp-link hardware, then anybody can walk to the company and if any tp-link device is physically accessable, then one could gain root access over that device.
