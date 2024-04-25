@@ -193,7 +193,7 @@ Knowing that some company officially states it uses tp-link hardware, then anybo
 ## How to run Omada Discovery Utility on Linux?
 
 - tp-link support and forum staff never revealed how to run omada discovery utility on Linux and this question was not replied several times, latest example [here](https://community.tp-link.com/en/business/forum/topic/665148).
-- I used to run it with Oracle's JDK 1.8.0 241, you still can [download linux version from SourceForge](https://sourceforge.net/projects/javajdk-8/files/JDK8/jdk-8u241-linux-x64.tar.gz/download). Alternative download link of same file on ufile.io for the case that SourceForge does not work for some reason.
+- I used to run it with Oracle's JDK 1.8.0 241, you still can [download linux version from SourceForge](https://sourceforge.net/projects/javajdk-8/files/JDK8/jdk-8u241-linux-x64.tar.gz/download). [Alternative download link](https://ufile.io/mhfei5cy) of same file on ufile.io for the case that SourceForge does not work for some reason.
 - It does not work with OpenJDK.
 
 ### Example with Ubuntu 22.04
