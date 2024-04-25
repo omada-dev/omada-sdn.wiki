@@ -14,6 +14,8 @@
     - [Reboot device with `reboot -f`](#reboot-device-with-reboot--f)
     - [Why would I need root password?](#why-would-i-need-root-password)
     - [Why is it a bad idea if router is publicly reachable over ssh?](#why-is-it-a-bad-idea-if-router-is-publicly-reachable-over-ssh)
+  - [How to run Omada Discovery Utility on Linux?](#how-to-run-omada-discovery-utility-on-linux)
+    - [Example with Ubuntu 22.04](#example-with-ubuntu-2204)
 
 <!-- /TOC -->
 
@@ -187,3 +189,39 @@ To reboot device:
 Because tplink uses a process for root password which can be automated. It is somehow ok if only consumer routers would be affected by this security issue, but if you run omada controller with business (only in name) products, then it is somehow a "cold" shower for admins if they are aware that everybody can get easily "root access" if device is physically reachable and a mac address on the back side can be backed up.
 
 Knowing that some company officially states it uses tp-link hardware, then anybody can walk to the company and if any tp-link device is physically accessable, then one could gain root access over that device.
+
+## How to run Omada Discovery Utility on Linux?
+
+- tp-link support and forum staff never revealed how to run omada discovery utility on Linux and this question was not replied several times, latest example [here](https://community.tp-link.com/en/business/forum/topic/665148).
+- I used to run it with Oracle's JDK 1.8.0 241, you still can [download linux version from SourceForge](https://sourceforge.net/projects/javajdk-8/files/JDK8/jdk-8u241-linux-x64.tar.gz/download). Alternative download link of same file on ufile.io for the case that SourceForge does not work for some reason.
+- It does not work with OpenJDK.
+
+### Example with Ubuntu 22.04
+
+When I used omada, I was running omada discovery utility on linux and after years tp-link did not manage to inform its users about how to run omada discovery utility on linux, this guide should resolve this mystery. I was running it on ubuntu, it also works with any other linux distribution as long as have correct JDK 1.8.0 from Oracle, ***discovery utility does not work with OpenJDK***.
+
+1. Extract [downloaded Oracle's JDK 1.8.0 241](https://sourceforge.net/projects/javajdk-8/files/JDK8/jdk-8u241-linux-x64.tar.gz/download) to some folder
+   * in this guide I export it to: `/opt/jdk` with java's binary folder: `/opt/jdk/jdk1.8.0_241/bin`
+2. create launcher script, here is example
+   * where JAVA_HOME and JAVA_BIN variables are set to the folder where you extracted Oracle's JDK 1.8.0 241
+   * with path `~/bin/OmadaDiscoveryUtility`:
+   
+   ```Bash
+   cat <<EOF | tee ~/bin/OmadaDiscoveryUtility
+   #!/bin/bash
+   # change default java with: sudo update-alternatives --config java
+   # example: /opt/jdk/jdk1.8.0_241/bin/java -jar /opt/bin/omada-discovery-utility-5.0.8.jar
+   # default folder on ubuntu: /usr/lib/jvm/java-*
+   export JAVA_HOME=/opt/jdk/jdk1.8.0_241
+   export JAVA_BIN=$JAVA_HOME/bin/java
+   
+   $JAVA_BIN -jar /opt/bin/omada-discovery-utility-5.0.8.jar
+   EOF
+
+   chmod +x ~/bin/OmadaDiscoveryUtility
+   ```
+3. Start omada discovery via terminal launching your script `~/bin/OmadaDiscoveryUtility`
+
+_You can create desktop icons/launchers which run your script if you do not want to open terminal each time, please reffer to your distribution's manual about how to create desktop shortcuts._
+
+
